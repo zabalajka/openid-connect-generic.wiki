@@ -11,3 +11,4 @@
 
 * Install `curl` via `apt-get` instead of `snap`. ([see this issue](https://github.com/woutervb/snap-curl/issues/2))
 * If composer step produces error that says `/app/vendors` is not accessible, try making permissions of `./` (repository) less strict. Files will be downloaded into `./vendor` folder.
+* If during `npm start` (which calls `wp-env`) you get access denied for `./wordpress/wp-content/uploads`, try making permissions of `./wordpress` folder less strict. This folder is initially created by Docker temporary user, but `wp-env` runs under your context.
