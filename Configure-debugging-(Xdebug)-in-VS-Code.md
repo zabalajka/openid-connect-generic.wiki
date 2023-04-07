@@ -21,3 +21,4 @@
 
 ### Troubleshooting
 * Add line `xdebug_info();` to the `wordpress/index.php`. When opening any page, there should be Xdebug's output appended.
+* [Linux] It was not possible to connect from container to host (172.x.x.1:9003). I have no idea how to fix that. As a workaround, I modified `./node_modules/@wordpress/env/lib/init-config.js` and included line `RUN echo 'xdebug.client_host=192.168.2.5' >> /usr/local/etc/php/php.ini` to explicitly define host physical address.
