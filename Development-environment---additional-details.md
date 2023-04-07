@@ -9,5 +9,5 @@
 
 ## Linux
 
-* Install `curl` via `apt-get` instead of `snap`.
-* If composer step produces error that says `/app/vendors` is not accessible, try making permissions of `./` (repository) less strict.
+* Install `curl` via `apt-get` instead of `snap`. ([see this issue](https://github.com/woutervb/snap-curl/issues/2))
+* If composer step produces error that says `/app/vendors` is not accessible, try making permissions of `./` (repository) less strict. Files will be downloaded into `./vendor` folder.
